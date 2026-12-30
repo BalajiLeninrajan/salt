@@ -32,14 +32,6 @@
    overscroll dragged it down with the document. */
 html { overscroll-behavior-y: none; }
 
-/* The recipe fades the bar's rule and cast in over the first 60px of scroll.
-   This bar is opaque mantle on the mantle page, so it keeps its bottom rule
-   at rest and the edge is there before anyone scrolls. */
-.topbar {
-  animation: none;
-  border-bottom-color: var(--surface-0);
-}
-
 /* ── the swear jar (st-) ───────────────────────────────────────────────────
    Every swear is one coin. The jar is a carved well for the glass under a
    raised lid, holding a heap of coins in their owner's color. The
