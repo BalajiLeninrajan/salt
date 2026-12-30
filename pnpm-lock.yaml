@@ -22,8 +22,8 @@ importers:
         specifier: ^1.11.3
         version: 1.11.3(@types/react@19.2.18)(posthog-js@1.436.1(@types/react@19.2.18)(react@19.2.8))(react@19.2.8)
       catppuccin-neu:
-        specifier: github:BalajiLeninrajan/catppuccin-neu#v2.0.1
-        version: https://codeload.github.com/BalajiLeninrajan/catppuccin-neu/tar.gz/8ca6cd1f8263b96617118cf8949e094d9b991d98
+        specifier: github:BalajiLeninrajan/catppuccin-neu#v3.0.0
+        version: https://codeload.github.com/BalajiLeninrajan/catppuccin-neu/tar.gz/079445c5e735193db5ccd17dc29e46c5a008e119
       posthog-js:
         specifier: ^1.436.1
         version: 1.436.1(@types/react@19.2.18)(react@19.2.8)
@@ -1169,9 +1169,9 @@ packages:
   caniuse-lite@1.0.30001809:
     resolution: {integrity: sha512-xxWVywk6a6Arlk+hymeycyn/VgqEfLDxupvhH/xiY5SJ/18kmi9o6MiO320DCUzypORHLtvh0I4i04tUhCNHNQ==}
 
-  catppuccin-neu@https://codeload.github.com/BalajiLeninrajan/catppuccin-neu/tar.gz/8ca6cd1f8263b96617118cf8949e094d9b991d98:
-    resolution: {gitHosted: true, integrity: sha512-gQgRo0rm796UeNisYQMmg/72er8UZ6uy5sWOLjNxNXkSu9hh/njbrEFWfDY5dqFjs9ScL77xbJ1otHwbqV7KZg==, tarball: https://codeload.github.com/BalajiLeninrajan/catppuccin-neu/tar.gz/8ca6cd1f8263b96617118cf8949e094d9b991d98}
-    version: 2.0.1
+  catppuccin-neu@https://codeload.github.com/BalajiLeninrajan/catppuccin-neu/tar.gz/079445c5e735193db5ccd17dc29e46c5a008e119:
+    resolution: {gitHosted: true, tarball: https://codeload.github.com/BalajiLeninrajan/catppuccin-neu/tar.gz/079445c5e735193db5ccd17dc29e46c5a008e119}
+    version: 3.0.0
     engines: {node: '>=18'}
     hasBin: true
 
@@ -2467,7 +2467,7 @@ snapshots:
 
   caniuse-lite@1.0.30001809: {}
 
-  catppuccin-neu@https://codeload.github.com/BalajiLeninrajan/catppuccin-neu/tar.gz/8ca6cd1f8263b96617118cf8949e094d9b991d98: {}
+  catppuccin-neu@https://codeload.github.com/BalajiLeninrajan/catppuccin-neu/tar.gz/079445c5e735193db5ccd17dc29e46c5a008e119: {}
 
   chai@5.3.3:
     dependencies:

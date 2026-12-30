@@ -138,7 +138,7 @@ function ReportPage({ report }: { report: Report }) {
 function Frame({ action, children }: { action?: ReactNode; children: ReactNode }) {
   return (
     <div className="app-shell" style={vars({ "--page-width": "1080px" })}>
-      <header className="topbar is-split cn-bg-mantle">
+      <header className="topbar is-split">
         <a className="wordmark is-lg" href="/">
           <Logo />
         </a>
